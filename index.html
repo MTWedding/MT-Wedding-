@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💍 Thiệp Cưới MT Wedding</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:#fffaf8;
+color:#333;
+overflow-x:hidden;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#ffe8ef,#fff6df);
+padding:20px;
+}
+
+header h1{
+font-family:'Playfair Display',serif;
+font-size:55px;
+color:#b76e79;
+margin-bottom:15px;
+}
+
+header h2{
+font-size:22px;
+font-weight:400;
+margin-bottom:25px;
+}
+
+.btn{
+padding:14px 30px;
+background:#b76e79;
+color:white;
+text-decoration:none;
+border-radius:40px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#9f5a66;
+}
+
+section{
+padding:80px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+.title{
+font-size:36px;
+color:#b76e79;
+margin-bottom:25px;
+text-align:center;
+font-family:'Playfair Display',serif;
+}
+
+.story{
+font-size:18px;
+line-height:1.8;
+text-align:center;
+}
+
+.countdown{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.box{
+width:120px;
+height:120px;
+border-radius:20px;
+background:white;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.box span:first-child{
+font-size:38px;
+font-weight:bold;
+color:#b76e79;
+}
+
+.box span:last-child{
+margin-top:8px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:18px;
+}
+
+footer{
+padding:50px;
+background:#b76e79;
+color:white;
+text-align:center;
+}</style>
+
+</head>
+<body>
+
+<header>
+
+<h1>Minh Trung ❤️ Trúc Ly</h1>
+
+<h2>Trân trọng kính mời bạn đến dự lễ thành hôn của chúng mình</h2>
+
+<a href="#count" class="btn">Xem Thiệp</a>
+
+</header>
+
+<section id="count">
+
+<h2 class="title">Đếm Ngược Ngày Cưới</h2>
+
+<div class="countdown">
+
+<div class="box">
+<span id="days">0</span>
+<span>Ngày</span>
+</div>
+
+<div class="box">
+<span id="hours">0</span>
+<span>Giờ</span>
+</div>
+
+<div class="box">
+<span id="minutes">0</span>
+<span>Phút</span>
+</div>
+
+<div class="box">
+<span id="seconds">0</span>
+<span>Giây</span>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Câu Chuyện Của Chúng Mình</h2>
+
+<p class="story">
+
+Từ những lần gặp gỡ đầu tiên...
+đến những ngày cùng nhau vượt qua khó khăn,
+chúng mình đã cùng viết nên một câu chuyện thật đẹp.
+
+Ngày hôm nay,
+chúng mình mong được chia sẻ niềm hạnh phúc ấy
+với gia đình, người thân và bạn bè.
+
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">Album Ảnh</h2>
+
+<div class="gallery">
+
+<img src="https://picsum.photos/600/700?1">
+
+<img src="https://picsum.photos/600/700?2">
+
+<img src="https://picsum.photos/600/700?3">
+
+<img src="https://picsum.photos/600/700?4">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Địa Điểm Tổ Chức</h2>
+
+<p style="text-align:center;font-size:18px;margin-bottom:20px;">
+
+📍 Nhà hàng tiệc cưới
+
+</p>
+
+<p style="text-align:center;">
+
+<a class="btn"
+href="https://maps.google.com"
+target="_blank">
+
+Mở Google Maps
+
+</a>
+
+</p>
+
+</section><footer>
+
+<h2>Cảm ơn bạn đã dành thời gian xem thiệp cưới ❤️</h2>
+
+<p style="margin-top:15px;">
+Rất hân hạnh được đón tiếp bạn trong ngày trọng đại của chúng mình.
+</p>
+
+</footer>
+
+<script>
+
+const weddingDate = new Date("2027-01-01T11:00:00").getTime();
+
+const timer = setInterval(function(){
+
+const now = new Date().getTime();
+
+const distance = weddingDate - now;
+
+const days = Math.floor(distance/(1000*60*60*24));
+
+const hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+const minutes = Math.floor((distance%(1000*60*60))/(1000*60));
+
+const seconds = Math.floor((distance%(1000*60))/1000);
+
+document.getElementById("days").innerHTML = days;
+document.getElementById("hours").innerHTML = hours;
+document.getElementById("minutes").innerHTML = minutes;
+document.getElementById("seconds").innerHTML = seconds;
+
+if(distance < 0){
+
+clearInterval(timer);
+
+document.getElementById("days").innerHTML = "0";
+document.getElementById("hours").innerHTML = "0";
+document.getElementById("minutes").innerHTML = "0";
+document.getElementById("seconds").innerHTML = "0";
+
+}
+
+},1000);
+
+</script>
+
+</body>
+</html>
