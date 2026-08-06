@@ -20,7 +20,6 @@ background:#fffaf8;
 color:#333;
 overflow-x:hidden;
 }
-
 header{
 height:100vh;
 display:flex;
@@ -28,34 +27,50 @@ flex-direction:column;
 justify-content:center;
 align-items:center;
 text-align:center;
-background:linear-gradient(135deg,#ffe8ef,#fff6df);
 padding:20px;
+position:relative;
+overflow:hidden;
+
+background:
+linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+url("https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1600&q=80");
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
 }
 
 header h1{
 font-family:'Playfair Display',serif;
-font-size:55px;
-color:#b76e79;
+font-size:58px;
+color:#fff;
+text-shadow:0 5px 20px rgba(0,0,0,.4);
 margin-bottom:15px;
 }
-
 header h2{
 font-size:22px;
-font-weight:400;
-margin-bottom:25px;
+font-weight:300;
+color:white;
+margin-bottom:30px;
+text-shadow:0 3px 10px rgba(0,0,0,.3);
 }
 
 .btn{
-padding:14px 30px;
+display:inline-block;
+padding:15px 38px;
 background:#b76e79;
 color:white;
 text-decoration:none;
-border-radius:40px;
-transition:.3s;
+border-radius:50px;
+font-weight:600;
+transition:.35s;
+box-shadow:0 10px 25px rgba(183,110,121,.4);
 }
 
 .btn:hover{
-background:#9f5a66;
+transform:translateY(-3px);
+background:#a85f6b;
+box-shadow:0 15px 35px rgba(183,110,121,.5);
 }
 
 section{
