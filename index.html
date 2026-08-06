@@ -124,7 +124,48 @@ padding:50px;
 background:#b76e79;
 color:white;
 text-align:center;
-}</style>
+}
+.family{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.family-card{
+background:#ffffff;
+padding:35px;
+border-radius:25px;
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+text-align:center;
+transition:.3s;
+border:1px solid #f2d7dd;
+}
+
+.family-card:hover{
+transform:translateY(-8px);
+box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.family-card h3{
+color:#b76e79;
+margin-bottom:20px;
+font-size:26px;
+font-family:'Playfair Display',serif;
+}
+
+.family-card h4{
+font-size:30px;
+color:#b76e79;
+margin:12px 0;
+font-family:'Playfair Display',serif;
+}
+
+.family-card p{
+font-size:17px;
+line-height:1.8;
+}
+</style>
 
 </head>
 <body>
@@ -137,8 +178,51 @@ text-align:center;
 
 <a href="#count" class="btn">Xem Thiệp</a>
 
-</header>
+</header><section id="family">
 
+<h2 class="title">Hai Bên Gia Đình</h2>
+
+<div class="family">
+
+<div class="family-card">
+
+<h3>🤵 TƯ GIA NAM</h3>
+
+<p><strong>Ông:</strong> ..................................</p>
+
+<p><strong>Bà:</strong> ..................................</p>
+
+<br>
+
+<p><strong>Trưởng Nam</strong></p>
+
+<h4>Minh Trung</h4>
+
+<p>📍 Địa chỉ: ..................................</p>
+
+</div>
+
+<div class="family-card">
+
+<h3>👰 TƯ GIA NỮ</h3>
+
+<p><strong>Ông:</strong> ..................................</p>
+
+<p><strong>Bà:</strong> ..................................</p>
+
+<br>
+
+<p><strong>Trưởng Nữ</strong></p>
+
+<h4>Trúc Ly</h4>
+
+<p>📍 Địa chỉ: ..................................</p>
+
+</div>
+
+</div>
+
+</section>
 <section id="count">
 
 <h2 class="title">Đếm Ngược Ngày Cưới</h2>
